@@ -31,6 +31,7 @@ def extract_zip(zip_path, password_path):
 
 
 
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='Extract files from a zip archive using a list of passwords.')
     parser.add_argument('zip_path', type=str, help='Path to the zip file to extract.')
